@@ -1,0 +1,64 @@
+.cards-container {
+  display: flex;
+  justify-content: center;
+  margin: 80px auto;
+  max-width: 1200px;
+}
+
+.card {
+  flex: 1;
+  padding: 48px 32px;
+  border-radius: 10px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-height: 400px;
+}
+
+.card:nth-child(1) {
+  background-color: #e88d23;
+}
+
+.card:nth-child(2) {
+  background-color: #006f75;
+}
+
+.card:nth-child(3) {
+  background-color: #00494a;
+}
+
+.card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.card img {
+  margin-bottom: 24px;
+}
+
+.card button {
+  padding: 15px 30px;
+  background-color: #fff;
+  color: #0eb4c1;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card button:hover {
+  background-color: #e1e1e1;
+}
